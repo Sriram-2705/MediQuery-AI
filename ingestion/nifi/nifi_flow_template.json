@@ -1,0 +1,208 @@
+{
+    "flow_template": {
+        "name": "Multi-Hospital Patient Data Ingestion Pipeline",
+        "version": "1.0.0",
+        "description": "Apache NiFi flow template for ingesting patient health records from multiple hospital systems, validating, detecting source, normalizing, and routing to downstream processing.",
+        "processor_groups": [
+            {
+                "name": "Hospital Data Ingestion",
+                "processors": [
+                    {
+                        "type": "org.apache.nifi.processors.standard.GetFile",
+                        "name": "Watch Hospital A Folder",
+                        "properties": {
+                            "Input Directory": "${HOSPITAL_A_DIR}",
+                            "File Filter": ".*\\.json$",
+                            "Keep Source File": "false",
+                            "Polling Interval": "5 sec",
+                            "Batch Size": "10"
+                        },
+                        "scheduling": {
+                            "strategy": "TIMER_DRIVEN",
+                            "period": "2 sec"
+                        }
+                    },
+                    {
+                        "type": "org.apache.nifi.processors.standard.GetFile",
+                        "name": "Watch Hospital B Folder",
+                        "properties": {
+                            "Input Directory": "${HOSPITAL_B_DIR}",
+                            "File Filter": ".*\\.json$",
+                            "Keep Source File": "false",
+                            "Polling Interval": "5 sec",
+                            "Batch Size": "10"
+                        }
+                    },
+                    {
+                        "type": "org.apache.nifi.processors.standard.GetFile",
+                        "name": "Watch Hospital C Folder",
+                        "properties": {
+                            "Input Directory": "${HOSPITAL_C_DIR}",
+                            "File Filter": ".*\\.json$",
+                            "Keep Source File": "false"
+                        }
+                    },
+                    {
+                        "type": "org.apache.nifi.processors.standard.GetFile",
+                        "name": "Watch Hospital D Folder",
+                        "properties": {
+                            "Input Directory": "${HOSPITAL_D_DIR}",
+                            "File Filter": ".*\\.json$",
+                            "Keep Source File": "false"
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "Validation",
+                "processors": [
+                    {
+                        "type": "org.apache.nifi.processors.standard.ValidateRecord",
+                        "name": "Validate JSON Structure",
+                        "properties": {
+                            "Record Reader": "JsonTreeReader",
+                            "Record Writer": "JsonRecordSetWriter",
+                            "Schema Access Strategy": "Infer Schema",
+                            "Allow Extra Fields": "true"
+                        },
+                        "relationships": {
+                            "valid": "Detect Hospital Source",
+                            "invalid": "Log Invalid Records"
+                        }
+                    },
+                    {
+                        "type": "org.apache.nifi.processors.standard.LogAttribute",
+                        "name": "Log Invalid Records",
+                        "properties": {
+                            "Log Level": "WARN",
+                            "Log Payload": "true"
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "Source Detection",
+                "processors": [
+                    {
+                        "type": "org.apache.nifi.processors.standard.EvaluateJsonPath",
+                        "name": "Extract Hospital Identifiers",
+                        "properties": {
+                            "hospital_code": "$.hospital_code",
+                            "facility_code": "$.facility_code",
+                            "facility_id": "$.facility_id",
+                            "klinik_id": "$.klinik_id"
+                        }
+                    },
+                    {
+                        "type": "org.apache.nifi.processors.standard.RouteOnAttribute",
+                        "name": "Detect Hospital Source",
+                        "properties": {
+                            "hospital_a": "${hospital_code:equals('HOSP_A')}",
+                            "hospital_b": "${facility_code:equals('HOSP_B')}",
+                            "hospital_c": "${facility_id:equals('HOSP_C')}",
+                            "hospital_d": "${klinik_id:equals('HOSP_D')}"
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "Record Extraction",
+                "processors": [
+                    {
+                        "type": "org.apache.nifi.processors.standard.SplitJson",
+                        "name": "Split Hospital A Records",
+                        "properties": {
+                            "JsonPath Expression": "$.records[*]"
+                        }
+                    },
+                    {
+                        "type": "org.apache.nifi.processors.standard.SplitJson",
+                        "name": "Split Hospital B Records",
+                        "properties": {
+                            "JsonPath Expression": "$.patient_records[*]"
+                        }
+                    },
+                    {
+                        "type": "org.apache.nifi.processors.standard.SplitJson",
+                        "name": "Split Hospital C Records",
+                        "properties": {
+                            "JsonPath Expression": "$.entry[*]"
+                        }
+                    },
+                    {
+                        "type": "org.apache.nifi.processors.standard.SplitJson",
+                        "name": "Split Hospital D Records",
+                        "properties": {
+                            "JsonPath Expression": "$.patienten[*]"
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "Deduplication",
+                "processors": [
+                    {
+                        "type": "org.apache.nifi.processors.standard.DetectDuplicate",
+                        "name": "Deduplicate Records",
+                        "properties": {
+                            "Cache Entry Identifier": "${hash.content:hashContent('SHA-256')}",
+                            "Distributed Cache Service": "DistributedMapCacheServer",
+                            "Age Off Duration": "24 hours"
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "Metadata Enrichment",
+                "processors": [
+                    {
+                        "type": "org.apache.nifi.processors.standard.UpdateAttribute",
+                        "name": "Add Ingestion Metadata",
+                        "properties": {
+                            "ingestion.timestamp": "${now():format('yyyy-MM-dd HH:mm:ss')}",
+                            "ingestion.source.hospital": "${hospital_id}",
+                            "ingestion.pipeline.version": "1.0.0"
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "Output",
+                "processors": [
+                    {
+                        "type": "org.apache.nifi.processors.standard.PutFile",
+                        "name": "Write to Processing Queue",
+                        "properties": {
+                            "Directory": "${PROCESSING_QUEUE_DIR}",
+                            "Conflict Resolution Strategy": "rename"
+                        }
+                    }
+                ]
+            }
+        ],
+        "controller_services": [
+            {
+                "type": "org.apache.nifi.json.JsonTreeReader",
+                "name": "JsonTreeReader"
+            },
+            {
+                "type": "org.apache.nifi.json.JsonRecordSetWriter",
+                "name": "JsonRecordSetWriter"
+            },
+            {
+                "type": "org.apache.nifi.distributed.cache.server.map.DistributedMapCacheServer",
+                "name": "DistributedMapCacheServer",
+                "properties": {
+                    "Port": "4557"
+                }
+            }
+        ],
+        "variables": {
+            "HOSPITAL_A_DIR": "./ingestion/datasets/output/hospital_a",
+            "HOSPITAL_B_DIR": "./ingestion/datasets/output/hospital_b",
+            "HOSPITAL_C_DIR": "./ingestion/datasets/output/hospital_c",
+            "HOSPITAL_D_DIR": "./ingestion/datasets/output/hospital_d",
+            "PROCESSING_QUEUE_DIR": "./ingestion/datasets/processed"
+        }
+    }
+}

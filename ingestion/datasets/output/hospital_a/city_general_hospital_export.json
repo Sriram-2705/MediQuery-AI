@@ -1,0 +1,1653 @@
+{
+  "hospital_source": "City General Hospital",
+  "hospital_code": "HOSP_A",
+  "export_date": "07/05/2026",
+  "record_count": 55,
+  "records": [
+    {
+      "mrn": "CG-010001",
+      "patient_name": "Lopez, Ashley",
+      "dob": "12/25/1985",
+      "sex": "F",
+      "diagnosis": "GERD; BPH",
+      "medications": "Azithromycin 250mg QD x5d; Metoprolol 25mg BID",
+      "attending_physician": "Dr. A. Nguyen",
+      "dept": "Orthopedics",
+      "doctor_notes": "Pt admitted w/ acute HA. Tenderness at RUQ. Consult Endocrinology for eval.",
+      "labs": [
+        {
+          "test": "BNP",
+          "result": "279 pg/mL",
+          "dt": "07/26/2024"
+        }
+      ],
+      "admit_dt": "08/27/2025",
+      "discharge_dt": "10/23/2025",
+      "allergies": "ACE inhibitors; Iodine contrast",
+      "vitals": "BP 161/92, HR 100, T 97.9F, RR 28, SpO2 94%",
+      "phone": "(223) 490-8761",
+      "addr": "4300 Elm Blvd, Georgetown"
+    },
+    {
+      "mrn": "CG-010002",
+      "patient_name": "Thompson, Mark",
+      "dob": "04/11/1941",
+      "sex": "M",
+      "diagnosis": "MDD",
+      "medications": "Duloxetine 60mg QD; Clopidogrel 75mg QD",
+      "attending_physician": "Dr. J. Ramirez",
+      "dept": "Nephrology",
+      "doctor_notes": "Pt admitted w/ acute polydipsia. Neuro exam grossly intact. Consult Internal Medicine for eval.",
+      "labs": [
+        {
+          "test": "Troponin",
+          "result": "1.98 ng/mL",
+          "dt": "02/28/2025"
+        },
+        {
+          "test": "Urinalysis",
+          "result": "pH 6.0, SG 1.020, Protein neg, Glucose neg",
+          "dt": "10/24/2025"
+        },
+        {
+          "test": "CRP",
+          "result": "14.1 mg/L",
+          "dt": "08/06/2024"
+        }
+      ],
+      "admit_dt": "05/24/2025",
+      "discharge_dt": "12/05/2025",
+      "allergies": "Ciprofloxacin; Peanuts",
+      "phone": "(987) 868-6668",
+      "addr": "2494 Pine Ln, Madison"
+    },
+    {
+      "mrn": "CG-010003",
+      "patient_name": "Jones, Elizabeth",
+      "dob": "10/17/1987",
+      "sex": "F",
+      "diagnosis": "HCC",
+      "medications": "Rivaroxaban 20mg QD; Pantoprazole 40mg QD",
+      "attending_physician": "Dr. J. Ramirez",
+      "dept": "Emergency Medicine",
+      "doctor_notes": "Post-op day 14. Wound healing well. No signs of infection. Cont. ABx.",
+      "labs": [
+        {
+          "test": "LFTs",
+          "result": "AST 25, ALT 30, ALP 70, T.Bili 0.8",
+          "dt": "10/24/2024"
+        },
+        {
+          "test": "HbA1c",
+          "result": "6.1%",
+          "dt": "08/15/2024"
+        },
+        {
+          "test": "CRP",
+          "result": "11.9 mg/L",
+          "dt": "03/22/2024"
+        },
+        {
+          "test": "PSA",
+          "result": "11.3 ng/mL",
+          "dt": "04/02/2025"
+        }
+      ],
+      "admit_dt": "03/14/2024",
+      "discharge_dt": "12/16/2025",
+      "allergies": "Latex",
+      "phone": "(806) 394-1692",
+      "addr": "3083 Main St, Chester"
+    },
+    {
+      "mrn": "CG-010004",
+      "patient_name": "Martin, George",
+      "dob": "01/04/1953",
+      "sex": "M",
+      "diagnosis": "PD; BPH",
+      "medications": "Pantoprazole 40mg QD; Rivaroxaban 20mg QD; Furosemide 40mg QD",
+      "attending_physician": "Dr. L. Johansson",
+      "dept": "Emergency Medicine",
+      "doctor_notes": "New dx PD. Started on Albuterol. Educated pt re: compliance. Labs ordered.",
+      "labs": [
+        {
+          "test": "LFTs",
+          "result": "AST 25, ALT 30, ALP 70, T.Bili 0.8",
+          "dt": "04/15/2025"
+        }
+      ],
+      "admit_dt": "01/11/2025",
+      "discharge_dt": "06/22/2025",
+      "allergies": "Amoxicillin; NKDA; Shellfish",
+      "vitals": "BP 105/91, HR 113, T 97.9F, RR 18, SpO2 94%",
+      "phone": "(211) 623-5905",
+      "addr": "6272 Oak Ave, Georgetown"
+    },
+    {
+      "mrn": "CG-010005",
+      "patient_name": "Taylor, Sandra",
+      "dob": "07/28/1979",
+      "sex": "F",
+      "diagnosis": "HCC",
+      "medications": "Prednisone 10mg QD",
+      "attending_physician": "Dr. P. Chakraborty",
+      "dept": "Endocrinology",
+      "doctor_notes": "Pt admitted w/ acute diarrhea. JVD noted. Consult ICU for eval.",
+      "labs": [
+        {
+          "test": "Urinalysis",
+          "result": "pH 6.0, SG 1.020, Protein neg, Glucose neg",
+          "dt": "04/17/2024"
+        },
+        {
+          "test": "LFTs",
+          "result": "AST 25, ALT 30, ALP 70, T.Bili 0.8",
+          "dt": "08/26/2025"
+        }
+      ],
+      "admit_dt": "03/05/2024",
+      "discharge_dt": "06/04/2025",
+      "allergies": "Erythromycin",
+      "addr": "9006 Pine Ln, Franklin"
+    },
+    {
+      "mrn": "CG-010006",
+      "patient_name": "Martinez, Karen",
+      "dob": "03/24/2002",
+      "sex": "F",
+      "diagnosis": "CHF; ALS",
+      "medications": "Prednisone 10mg QD; Azithromycin 250mg QD x5d; Warfarin 5mg QD",
+      "attending_physician": "Dr. A. Nguyen",
+      "dept": "ICU",
+      "doctor_notes": "F/U visit for CHF. Skin warm and dry. Continue current meds. RTC 6w.",
+      "labs": [
+        {
+          "test": "Lipid Panel",
+          "result": "TC 157, LDL 94, HDL 55, TG 283",
+          "dt": "01/01/2024"
+        },
+        {
+          "test": "ESR",
+          "result": "58 mm/hr",
+          "dt": "09/25/2025"
+        }
+      ],
+      "admit_dt": "03/22/2025",
+      "discharge_dt": "06/18/2025",
+      "allergies": "Erythromycin; Morphine; ACE inhibitors",
+      "phone": "(320) 788-1850",
+      "addr": "2313 Pine Ln, Georgetown"
+    },
+    {
+      "mrn": "CG-010007",
+      "patient_name": "Wilson, Jennifer",
+      "dob": "11/25/1967",
+      "sex": "F",
+      "diagnosis": "HTN; CVA",
+      "medications": "Insulin Glargine 20u QHS",
+      "attending_physician": "Dr. T. Williams",
+      "dept": "Pulmonology",
+      "doctor_notes": "Pt presents with c/o abd pain. Vitals stable. Wheezing noted on auscultation. Plan: Adjust dose and monitor.",
+      "labs": [
+        {
+          "test": "ESR",
+          "result": "71 mm/hr",
+          "dt": "07/22/2025"
+        },
+        {
+          "test": "PSA",
+          "result": "11.7 ng/mL",
+          "dt": "11/12/2024"
+        },
+        {
+          "test": "Lipid Panel",
+          "result": "TC 267, LDL 73, HDL 32, TG 89",
+          "dt": "02/08/2025"
+        }
+      ],
+      "admit_dt": "11/22/2025",
+      "discharge_dt": "09/11/2025",
+      "allergies": "Codeine; Erythromycin; Amoxicillin",
+      "vitals": "BP 139/88, HR 67, T 100.0F, RR 20, SpO2 97%",
+      "phone": "(435) 710-6095"
+    },
+    {
+      "mrn": "CG-010008",
+      "patient_name": "Lopez, Jennifer",
+      "dob": "04/08/1980",
+      "sex": "F",
+      "diagnosis": "DVT; Schizophrenia",
+      "medications": "Prednisone 10mg QD; Atorvastatin 40mg QHS; Duloxetine 60mg QD; Eliquis 5mg BID",
+      "attending_physician": "Dr. J. Ramirez",
+      "dept": "General Surgery",
+      "doctor_notes": "Discharge summary: Admitted for DVT. Treated w/ Tamsulosin. Stable for d/c.",
+      "labs": [
+        {
+          "test": "HbA1c",
+          "result": "10.0%",
+          "dt": "03/14/2024"
+        },
+        {
+          "test": "Vitamin D",
+          "result": "54 ng/mL",
+          "dt": "11/04/2024"
+        },
+        {
+          "test": "BNP",
+          "result": "1660 pg/mL",
+          "dt": "02/25/2024"
+        },
+        {
+          "test": "Ferritin",
+          "result": "358 ng/mL",
+          "dt": "08/22/2025"
+        }
+      ],
+      "admit_dt": "06/24/2025",
+      "discharge_dt": "05/24/2025",
+      "vitals": "BP 145/73, HR 98, T 97.8F, RR 19, SpO2 100%",
+      "phone": "(883) 422-4099",
+      "addr": "8983 Pine Ln, Clinton"
+    },
+    {
+      "mrn": "CG-010009",
+      "patient_name": "White, Dorothy",
+      "dob": "10/27/1997",
+      "sex": "F",
+      "diagnosis": "SLE",
+      "medications": "Aspirin 81mg QD; Duloxetine 60mg QD; Azithromycin 250mg QD x5d; Metformin 500mg BID; Omeprazole 20mg QD",
+      "attending_physician": "Dr. C. DeSilva",
+      "dept": "Internal Medicine",
+      "doctor_notes": "Post-op day 12. Wound healing well. No signs of infection. Cont. ABx.",
+      "labs": [
+        {
+          "test": "PT/INR",
+          "result": "PT 12.2s, INR 1.9",
+          "dt": "08/25/2025"
+        },
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "05/26/2025"
+        },
+        {
+          "test": "ESR",
+          "result": "26 mm/hr",
+          "dt": "06/09/2024"
+        },
+        {
+          "test": "Troponin",
+          "result": "4.87 ng/mL",
+          "dt": "04/28/2024"
+        }
+      ],
+      "admit_dt": "02/18/2024",
+      "discharge_dt": null,
+      "vitals": "BP 110/70, HR 74, T 99.9F, RR 20, SpO2 89%",
+      "phone": "(872) 524-8343",
+      "addr": "795 Oak Ave, Franklin"
+    },
+    {
+      "mrn": "CG-010010",
+      "patient_name": "Thompson, Barbara",
+      "dob": "01/03/1958",
+      "sex": "F",
+      "diagnosis": "COPD; DM2",
+      "medications": "Metformin 500mg BID; Clopidogrel 75mg QD; Albuterol 2puffs PRN; Eliquis 5mg BID",
+      "attending_physician": "Dr. L. Johansson",
+      "dept": "Gastroenterology",
+      "doctor_notes": "Routine check. COPD well-controlled. Tenderness at RUQ. No changes to regimen.",
+      "labs": [
+        {
+          "test": "PT/INR",
+          "result": "PT 17.0s, INR 3.8",
+          "dt": "08/23/2025"
+        },
+        {
+          "test": "Troponin",
+          "result": "0.55 ng/mL",
+          "dt": "12/07/2024"
+        }
+      ],
+      "admit_dt": "09/10/2025",
+      "discharge_dt": "05/04/2025",
+      "phone": "(202) 241-2852",
+      "addr": "7336 Maple Dr, Springfield"
+    },
+    {
+      "mrn": "CG-010011",
+      "patient_name": "Williams, Kenneth",
+      "dob": "08/09/1985",
+      "sex": "M",
+      "diagnosis": "OA; PD",
+      "medications": "Duloxetine 60mg QD; Gabapentin 300mg TID; Amlodipine 5mg QD; Eliquis 5mg BID",
+      "attending_physician": "Dr. T. Williams",
+      "dept": "Nephrology",
+      "doctor_notes": "Pt admitted w/ acute edema. Bilateral LE edema 2+. Consult Emergency Medicine for eval.",
+      "labs": [
+        {
+          "test": "ESR",
+          "result": "27 mm/hr",
+          "dt": "04/07/2024"
+        }
+      ],
+      "admit_dt": "04/30/2025",
+      "discharge_dt": "03/17/2025",
+      "allergies": "Ciprofloxacin",
+      "addr": "1604 Pine Ln, Franklin"
+    },
+    {
+      "mrn": "CG-010012",
+      "patient_name": "Moore, Michael",
+      "dob": "05/12/1942",
+      "sex": "M",
+      "diagnosis": "CLL",
+      "medications": "Duloxetine 60mg QD",
+      "attending_physician": "Dr. R. Patel",
+      "dept": "Emergency Medicine",
+      "doctor_notes": "Pt reports worsening dizziness x 8d. Exam shows Lungs CTA bilaterally. Adjusting Clopidogrel.",
+      "labs": [
+        {
+          "test": "CBC",
+          "result": "WBC 7.2, RBC 4.5, Hgb 13.2, Plt 250",
+          "dt": "05/13/2025"
+        }
+      ],
+      "admit_dt": "04/14/2024",
+      "discharge_dt": null,
+      "allergies": "ASA",
+      "vitals": "BP 151/84, HR 115, T 100.0F, RR 20, SpO2 99%",
+      "phone": "(622) 648-8782",
+      "addr": "3741 Oak Ave, Burlington"
+    },
+    {
+      "mrn": "CG-010013",
+      "patient_name": "Thomas, Brian",
+      "dob": "10/01/1984",
+      "sex": "M",
+      "diagnosis": "IPF; GERD",
+      "medications": "Levothyroxine 50mcg QD; Pantoprazole 40mg QD; Insulin Glargine 20u QHS",
+      "attending_physician": "Dr. K. Nakamura",
+      "dept": "Internal Medicine",
+      "doctor_notes": "Discharge summary: Admitted for IPF. Treated w/ Pantoprazole. Stable for d/c.",
+      "labs": [
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "12/17/2024"
+        },
+        {
+          "test": "Ferritin",
+          "result": "198 ng/mL",
+          "dt": "07/11/2024"
+        }
+      ],
+      "admit_dt": "03/14/2025",
+      "discharge_dt": null,
+      "vitals": "BP 118/64, HR 106, T 100.1F, RR 16, SpO2 90%",
+      "phone": "(536) 243-4287",
+      "addr": "6684 Maple Dr, Burlington"
+    },
+    {
+      "mrn": "CG-010014",
+      "patient_name": "Taylor, Jennifer",
+      "dob": "11/19/1952",
+      "sex": "F",
+      "diagnosis": "MS; Cirrhosis",
+      "medications": "Albuterol 2puffs PRN; Furosemide 40mg QD; Warfarin 5mg QD",
+      "attending_physician": "Dr. P. Chakraborty",
+      "dept": "Psychiatry",
+      "doctor_notes": "Routine check. MS well-controlled. S1S2 regular, no murmurs. No changes to regimen.",
+      "labs": [
+        {
+          "test": "CRP",
+          "result": "4.5 mg/L",
+          "dt": "04/29/2025"
+        },
+        {
+          "test": "ESR",
+          "result": "80 mm/hr",
+          "dt": "10/01/2025"
+        }
+      ],
+      "admit_dt": "03/28/2025",
+      "discharge_dt": "08/20/2025",
+      "allergies": "Latex",
+      "vitals": "BP 157/97, HR 84, T 98.5F, RR 15, SpO2 100%",
+      "phone": "(698) 526-8712",
+      "addr": "3406 Main St, Burlington"
+    },
+    {
+      "mrn": "CG-010015",
+      "patient_name": "Thomas, Carol",
+      "dob": "02/27/1995",
+      "sex": "F",
+      "diagnosis": "ALS; GBM",
+      "medications": "Atorvastatin 40mg QHS; Eliquis 5mg BID; Aspirin 81mg QD; Clopidogrel 75mg QD",
+      "attending_physician": "Dr. A. Nguyen",
+      "dept": "Oncology",
+      "doctor_notes": "Pt reports worsening dyspnea on exertion x 7d. Exam shows Bilateral LE edema 2+. Adjusting Amlodipine.",
+      "labs": [
+        {
+          "test": "Ferritin",
+          "result": "445 ng/mL",
+          "dt": "07/26/2025"
+        },
+        {
+          "test": "ESR",
+          "result": "54 mm/hr",
+          "dt": "06/10/2024"
+        },
+        {
+          "test": "HbA1c",
+          "result": "6.8%",
+          "dt": "10/16/2025"
+        },
+        {
+          "test": "CBC",
+          "result": "WBC 7.2, RBC 4.5, Hgb 13.2, Plt 250",
+          "dt": "02/09/2024"
+        }
+      ],
+      "admit_dt": "05/27/2025",
+      "discharge_dt": "12/17/2025",
+      "vitals": "BP 175/67, HR 119, T 97.2F, RR 24, SpO2 90%",
+      "phone": "(786) 502-5030"
+    },
+    {
+      "mrn": "CG-010016",
+      "patient_name": "Anderson, Daniel",
+      "dob": "05/19/1989",
+      "sex": "M",
+      "diagnosis": "PTSD",
+      "medications": "Levothyroxine 50mcg QD; Furosemide 40mg QD; Metoprolol 25mg BID",
+      "attending_physician": "Dr. R. Patel",
+      "dept": "Rheumatology",
+      "doctor_notes": "F/U visit for PTSD. Lungs CTA bilaterally. Continue current meds. RTC 4w.",
+      "labs": [
+        {
+          "test": "Urinalysis",
+          "result": "pH 6.0, SG 1.020, Protein neg, Glucose neg",
+          "dt": "12/12/2025"
+        },
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "09/28/2024"
+        },
+        {
+          "test": "Ferritin",
+          "result": "54 ng/mL",
+          "dt": "08/08/2024"
+        },
+        {
+          "test": "Lipid Panel",
+          "result": "TC 279, LDL 191, HDL 39, TG 273",
+          "dt": "06/07/2024"
+        }
+      ],
+      "admit_dt": "09/30/2025",
+      "discharge_dt": "08/29/2025",
+      "allergies": "Erythromycin; Codeine; Iodine contrast",
+      "phone": "(636) 525-2846",
+      "addr": "3701 Oak Ave, Riverside"
+    },
+    {
+      "mrn": "CG-010017",
+      "patient_name": "Taylor, Donna",
+      "dob": "12/26/1977",
+      "sex": "F",
+      "diagnosis": "Pancreatitis",
+      "medications": "Albuterol 2puffs PRN",
+      "attending_physician": "Dr. J. Ramirez",
+      "dept": "Orthopedics",
+      "doctor_notes": "Pt admitted w/ acute palpitations. Crackles at bases. Consult Neurology for eval.",
+      "labs": [
+        {
+          "test": "Ferritin",
+          "result": "189 ng/mL",
+          "dt": "02/08/2025"
+        },
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "09/25/2024"
+        },
+        {
+          "test": "CRP",
+          "result": "12.4 mg/L",
+          "dt": "05/31/2024"
+        },
+        {
+          "test": "TSH",
+          "result": "1.55 mIU/L",
+          "dt": "11/03/2024"
+        }
+      ],
+      "admit_dt": "09/04/2024",
+      "discharge_dt": "04/25/2025",
+      "allergies": "Latex; ACE inhibitors; NKDA",
+      "vitals": "BP 142/70, HR 85, T 99.4F, RR 13, SpO2 100%",
+      "phone": "(209) 832-6696"
+    },
+    {
+      "mrn": "CG-010018",
+      "patient_name": "Smith, George",
+      "dob": "03/20/1990",
+      "sex": "M",
+      "diagnosis": "Pancreatitis; CLL",
+      "medications": "Warfarin 5mg QD; Levothyroxine 50mcg QD; Insulin Glargine 20u QHS",
+      "attending_physician": "Dr. A. Nguyen",
+      "dept": "Gastroenterology",
+      "doctor_notes": "Pt reports worsening dyspnea on exertion x 3d. Exam shows Abd soft, NT/ND. Adjusting Losartan.",
+      "labs": [
+        {
+          "test": "BNP",
+          "result": "1277 pg/mL",
+          "dt": "05/16/2024"
+        }
+      ],
+      "admit_dt": "12/12/2024",
+      "discharge_dt": "10/19/2025",
+      "vitals": "BP 142/80, HR 99, T 99.9F, RR 12, SpO2 100%",
+      "addr": "5790 Maple Dr, Franklin"
+    },
+    {
+      "mrn": "CG-010019",
+      "patient_name": "Miller, Jessica",
+      "dob": "09/19/1951",
+      "sex": "F",
+      "diagnosis": "MS; CLL",
+      "medications": "Sertraline 50mg QD; Tamsulosin 0.4mg QD; Eliquis 5mg BID; Furosemide 40mg QD",
+      "attending_physician": "Dr. R. Patel",
+      "dept": "Emergency Medicine",
+      "doctor_notes": "F/U visit for MS. Bilateral LE edema 2+. Continue current meds. RTC 6w.",
+      "labs": [
+        {
+          "test": "HbA1c",
+          "result": "8.6%",
+          "dt": "02/27/2024"
+        },
+        {
+          "test": "CBC",
+          "result": "WBC 7.2, RBC 4.5, Hgb 13.2, Plt 250",
+          "dt": "08/02/2025"
+        }
+      ],
+      "admit_dt": "02/06/2025",
+      "discharge_dt": null,
+      "allergies": "Morphine; Ciprofloxacin",
+      "vitals": "BP 129/82, HR 91, T 97.6F, RR 17, SpO2 91%",
+      "phone": "(241) 948-1901",
+      "addr": "7229 Main St, Franklin"
+    },
+    {
+      "mrn": "CG-010020",
+      "patient_name": "Perez, George",
+      "dob": "09/12/1958",
+      "sex": "M",
+      "diagnosis": "CHF; Pancreatitis",
+      "medications": "Prednisone 10mg QD; Clopidogrel 75mg QD; Azithromycin 250mg QD x5d; Sertraline 50mg QD",
+      "attending_physician": "Dr. A. Nguyen",
+      "dept": "Endocrinology",
+      "doctor_notes": "Routine check. CHF well-controlled. Guarding present. No changes to regimen.",
+      "labs": [
+        {
+          "test": "Ferritin",
+          "result": "447 ng/mL",
+          "dt": "10/24/2024"
+        },
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "01/22/2025"
+        }
+      ],
+      "admit_dt": "01/02/2025",
+      "discharge_dt": null,
+      "vitals": "BP 162/81, HR 67, T 101.3F, RR 27, SpO2 94%",
+      "phone": "(453) 407-1379",
+      "addr": "7260 Main St, Clinton"
+    },
+    {
+      "mrn": "CG-010021",
+      "patient_name": "Gonzalez, Sarah",
+      "dob": "03/16/1986",
+      "sex": "F",
+      "diagnosis": "Schizophrenia; CAD",
+      "medications": "Insulin Glargine 20u QHS; Metoprolol 25mg BID",
+      "attending_physician": "Dr. K. Nakamura",
+      "dept": "Emergency Medicine",
+      "doctor_notes": "Post-op day 8. Wound healing well. No signs of infection. Cont. ABx.",
+      "labs": [
+        {
+          "test": "HbA1c",
+          "result": "7.6%",
+          "dt": "06/15/2024"
+        },
+        {
+          "test": "BNP",
+          "result": "1417 pg/mL",
+          "dt": "01/15/2024"
+        },
+        {
+          "test": "Urinalysis",
+          "result": "pH 6.0, SG 1.020, Protein neg, Glucose neg",
+          "dt": "05/30/2025"
+        }
+      ],
+      "admit_dt": "09/08/2024",
+      "discharge_dt": "04/05/2025",
+      "allergies": "Latex; Sulfa",
+      "phone": "(761) 247-4481",
+      "addr": "7593 Oak Ave, Springfield"
+    },
+    {
+      "mrn": "CG-010022",
+      "patient_name": "Lee, Melissa",
+      "dob": "10/24/1999",
+      "sex": "F",
+      "diagnosis": "OA",
+      "medications": "Aspirin 81mg QD",
+      "attending_physician": "Dr. P. Chakraborty",
+      "dept": "Orthopedics",
+      "doctor_notes": "F/U visit for OA. Neuro exam grossly intact. Continue current meds. RTC 8w.",
+      "labs": [
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "09/22/2024"
+        },
+        {
+          "test": "Troponin",
+          "result": "2.09 ng/mL",
+          "dt": "09/24/2024"
+        },
+        {
+          "test": "Urinalysis",
+          "result": "pH 6.0, SG 1.020, Protein neg, Glucose neg",
+          "dt": "08/12/2024"
+        }
+      ],
+      "admit_dt": "06/11/2024",
+      "discharge_dt": null,
+      "phone": "(936) 256-8868",
+      "addr": "4118 Oak Ave, Chester"
+    },
+    {
+      "mrn": "CG-010023",
+      "patient_name": "Wilson, Jessica",
+      "dob": "07/11/1995",
+      "sex": "F",
+      "diagnosis": "HTN; HLD",
+      "medications": "Metformin 500mg BID; Omeprazole 20mg QD",
+      "attending_physician": "Dr. C. DeSilva",
+      "dept": "Internal Medicine",
+      "doctor_notes": "Pt presents with c/o orthopnea. Vitals stable. Guarding present. Plan: Order imaging.",
+      "labs": [
+        {
+          "test": "ESR",
+          "result": "29 mm/hr",
+          "dt": "11/04/2025"
+        },
+        {
+          "test": "Lipid Panel",
+          "result": "TC 162, LDL 138, HDL 30, TG 120",
+          "dt": "02/27/2025"
+        }
+      ],
+      "admit_dt": "09/17/2025",
+      "discharge_dt": null,
+      "allergies": "PCN; Shellfish; Amoxicillin",
+      "phone": "(648) 284-3446",
+      "addr": "7267 Pine Ln, Chester"
+    },
+    {
+      "mrn": "CG-010024",
+      "patient_name": "Garcia, Joseph",
+      "dob": "03/09/1969",
+      "sex": "M",
+      "diagnosis": "Schizophrenia; HTN",
+      "medications": "Aspirin 81mg QD",
+      "attending_physician": "Dr. M. O'Brien",
+      "dept": "Internal Medicine",
+      "doctor_notes": "Discharge summary: Admitted for Schizophrenia. Treated w/ Omeprazole. Stable for d/c.",
+      "labs": [
+        {
+          "test": "BNP",
+          "result": "1834 pg/mL",
+          "dt": "01/09/2025"
+        },
+        {
+          "test": "ESR",
+          "result": "12 mm/hr",
+          "dt": "07/24/2025"
+        },
+        {
+          "test": "Urinalysis",
+          "result": "pH 6.0, SG 1.020, Protein neg, Glucose neg",
+          "dt": "09/18/2025"
+        },
+        {
+          "test": "CRP",
+          "result": "9.8 mg/L",
+          "dt": "03/17/2024"
+        }
+      ],
+      "admit_dt": "09/06/2024",
+      "discharge_dt": "01/25/2025",
+      "phone": "(436) 370-3419",
+      "addr": "9231 Maple Dr, Arlington"
+    },
+    {
+      "mrn": "CG-010025",
+      "patient_name": "Thompson, Michelle",
+      "dob": "03/04/1958",
+      "sex": "F",
+      "diagnosis": "PTSD; BPH",
+      "medications": "Gabapentin 300mg TID; Lisinopril 10mg QD; Metformin 500mg BID",
+      "attending_physician": "Dr. M. O'Brien",
+      "dept": "Gastroenterology",
+      "doctor_notes": "Pt reports worsening back pain x 13d. Exam shows Bilateral LE edema 2+. Adjusting HCTZ.",
+      "labs": [
+        {
+          "test": "Troponin",
+          "result": "1.74 ng/mL",
+          "dt": "05/20/2024"
+        },
+        {
+          "test": "HbA1c",
+          "result": "6.1%",
+          "dt": "12/31/2024"
+        }
+      ],
+      "admit_dt": "04/06/2024",
+      "discharge_dt": "06/02/2025",
+      "vitals": "BP 101/75, HR 102, T 100.7F, RR 26, SpO2 96%",
+      "phone": "(345) 420-7495",
+      "addr": "614 Elm Blvd, Fairview"
+    },
+    {
+      "mrn": "CG-010026",
+      "patient_name": "White, Lisa",
+      "dob": "10/11/1982",
+      "sex": "F",
+      "diagnosis": "DVT; NSCLC",
+      "medications": "Pantoprazole 40mg QD",
+      "attending_physician": "Dr. R. Patel",
+      "dept": "ICU",
+      "doctor_notes": "Pt admitted w/ acute edema. JVD noted. Consult Nephrology for eval.",
+      "labs": [
+        {
+          "test": "CRP",
+          "result": "12.1 mg/L",
+          "dt": "09/17/2025"
+        }
+      ],
+      "admit_dt": "05/24/2025",
+      "discharge_dt": null,
+      "allergies": "Iodine contrast",
+      "vitals": "BP 120/69, HR 87, T 97.4F, RR 12, SpO2 88%",
+      "phone": "(902) 609-9090",
+      "addr": "2297 Main St, Riverside"
+    },
+    {
+      "mrn": "CG-010027",
+      "patient_name": "Lee, Emily",
+      "dob": "01/24/1941",
+      "sex": "F",
+      "diagnosis": "AML; NSCLC",
+      "medications": "Losartan 50mg QD; Sertraline 50mg QD",
+      "attending_physician": "Dr. C. DeSilva",
+      "dept": "Rheumatology",
+      "doctor_notes": "Routine check. AML well-controlled. Skin warm and dry. No changes to regimen.",
+      "labs": [
+        {
+          "test": "BNP",
+          "result": "1740 pg/mL",
+          "dt": "02/22/2024"
+        },
+        {
+          "test": "CRP",
+          "result": "12.3 mg/L",
+          "dt": "05/20/2025"
+        }
+      ],
+      "admit_dt": "02/08/2024",
+      "discharge_dt": "10/04/2025",
+      "allergies": "Morphine; Erythromycin",
+      "vitals": "BP 168/62, HR 111, T 101.5F, RR 16, SpO2 97%",
+      "addr": "2121 Oak Ave, Franklin"
+    },
+    {
+      "mrn": "CG-010028",
+      "patient_name": "Johnson, Elizabeth",
+      "dob": "03/20/1960",
+      "sex": "F",
+      "diagnosis": "MRSA",
+      "medications": "Pantoprazole 40mg QD; Furosemide 40mg QD",
+      "attending_physician": "Dr. T. Williams",
+      "dept": "Nephrology",
+      "doctor_notes": "Routine check. MRSA well-controlled. Lungs CTA bilaterally. No changes to regimen.",
+      "labs": [
+        {
+          "test": "TSH",
+          "result": "1.75 mIU/L",
+          "dt": "04/20/2025"
+        },
+        {
+          "test": "BNP",
+          "result": "199 pg/mL",
+          "dt": "10/24/2024"
+        },
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "01/09/2025"
+        },
+        {
+          "test": "Troponin",
+          "result": "0.77 ng/mL",
+          "dt": "02/07/2024"
+        }
+      ],
+      "admit_dt": "01/25/2024",
+      "discharge_dt": "03/17/2025",
+      "vitals": "BP 176/93, HR 108, T 102.3F, RR 19, SpO2 98%",
+      "phone": "(382) 365-8350"
+    },
+    {
+      "mrn": "CG-010029",
+      "patient_name": "Williams, Kenneth",
+      "dob": "02/22/1941",
+      "sex": "M",
+      "diagnosis": "SLE; IPF",
+      "medications": "Furosemide 40mg QD; Aspirin 81mg QD; Pantoprazole 40mg QD; Metformin 500mg BID; Gabapentin 300mg TID",
+      "attending_physician": "Dr. L. Johansson",
+      "dept": "Internal Medicine",
+      "doctor_notes": "F/U visit for SLE. Tenderness at RUQ. Continue current meds. RTC 7w.",
+      "labs": [
+        {
+          "test": "CBC",
+          "result": "WBC 7.2, RBC 4.5, Hgb 13.2, Plt 250",
+          "dt": "11/18/2025"
+        }
+      ],
+      "admit_dt": "10/18/2024",
+      "discharge_dt": null,
+      "phone": "(894) 593-3099",
+      "addr": "8951 Maple Dr, Fairview"
+    },
+    {
+      "mrn": "CG-010030",
+      "patient_name": "Thomas, Kenneth",
+      "dob": "04/18/1940",
+      "sex": "M",
+      "diagnosis": "Sz disorder",
+      "medications": "Gabapentin 300mg TID; Duloxetine 60mg QD; Pantoprazole 40mg QD; Losartan 50mg QD; Clopidogrel 75mg QD",
+      "attending_physician": "Dr. M. O'Brien",
+      "dept": "Rheumatology",
+      "doctor_notes": "F/U visit for Sz disorder. JVD noted. Continue current meds. RTC 4w.",
+      "labs": [
+        {
+          "test": "HbA1c",
+          "result": "6.5%",
+          "dt": "04/06/2024"
+        }
+      ],
+      "admit_dt": "10/11/2024",
+      "discharge_dt": "01/06/2025",
+      "allergies": "Iodine contrast; Morphine",
+      "vitals": "BP 148/92, HR 55, T 99.3F, RR 16, SpO2 90%",
+      "phone": "(959) 981-4634",
+      "addr": "808 Oak Ave, Chester"
+    },
+    {
+      "mrn": "CG-010031",
+      "patient_name": "Anderson, Donna",
+      "dob": "01/11/1966",
+      "sex": "F",
+      "diagnosis": "CRC; Pancreatitis",
+      "medications": "Atorvastatin 40mg QHS; Gabapentin 300mg TID; HCTZ 25mg QD; Tamsulosin 0.4mg QD; Metformin 500mg BID",
+      "attending_physician": "Dr. S. Kim",
+      "dept": "General Surgery",
+      "doctor_notes": "Discharge summary: Admitted for CRC. Treated w/ Rivaroxaban. Stable for d/c.",
+      "labs": [
+        {
+          "test": "Troponin",
+          "result": "3.78 ng/mL",
+          "dt": "04/14/2024"
+        }
+      ],
+      "admit_dt": "01/07/2024",
+      "discharge_dt": "04/19/2025",
+      "allergies": "ACE inhibitors",
+      "phone": "(259) 467-8688",
+      "addr": "7792 Pine Ln, Madison"
+    },
+    {
+      "mrn": "CG-010032",
+      "patient_name": "White, Emily",
+      "dob": "05/05/1969",
+      "sex": "F",
+      "diagnosis": "AFib",
+      "medications": "HCTZ 25mg QD; Lisinopril 10mg QD",
+      "attending_physician": "Dr. R. Patel",
+      "dept": "Neurology",
+      "doctor_notes": "F/U visit for AFib. S1S2 regular, no murmurs. Continue current meds. RTC 8w.",
+      "labs": [
+        {
+          "test": "Vitamin D",
+          "result": "46 ng/mL",
+          "dt": "05/14/2024"
+        }
+      ],
+      "admit_dt": "07/22/2025",
+      "discharge_dt": "04/30/2025",
+      "allergies": "Amoxicillin; ACE inhibitors"
+    },
+    {
+      "mrn": "CG-010033",
+      "patient_name": "Taylor, George",
+      "dob": "05/06/1963",
+      "sex": "M",
+      "diagnosis": "DVT; C.diff",
+      "medications": "Albuterol 2puffs PRN; Warfarin 5mg QD; Rivaroxaban 20mg QD",
+      "attending_physician": "Dr. M. O'Brien",
+      "dept": "Rheumatology",
+      "doctor_notes": "Pt reports worsening dizziness x 4d. Exam shows S1S2 regular, no murmurs. Adjusting Aspirin.",
+      "labs": [
+        {
+          "test": "CRP",
+          "result": "11.1 mg/L",
+          "dt": "09/10/2024"
+        },
+        {
+          "test": "PT/INR",
+          "result": "PT 11.7s, INR 1.2",
+          "dt": "08/23/2025"
+        }
+      ],
+      "admit_dt": "03/17/2025",
+      "discharge_dt": "07/05/2025",
+      "allergies": "Peanuts; NSAIDs; Ciprofloxacin",
+      "vitals": "BP 173/90, HR 56, T 100.5F, RR 26, SpO2 88%",
+      "phone": "(556) 922-3825"
+    },
+    {
+      "mrn": "CG-010034",
+      "patient_name": "Jackson, Edward",
+      "dob": "02/11/1977",
+      "sex": "M",
+      "diagnosis": "MDD; HCC",
+      "medications": "Duloxetine 60mg QD; Omeprazole 20mg QD",
+      "attending_physician": "Dr. T. Williams",
+      "dept": "Psychiatry",
+      "doctor_notes": "Pt reports worsening N/V x 4d. Exam shows Neuro exam grossly intact. Adjusting Warfarin.",
+      "labs": [
+        {
+          "test": "PT/INR",
+          "result": "PT 16.1s, INR 1.7",
+          "dt": "05/14/2025"
+        },
+        {
+          "test": "Ferritin",
+          "result": "491 ng/mL",
+          "dt": "01/05/2024"
+        },
+        {
+          "test": "Troponin",
+          "result": "2.07 ng/mL",
+          "dt": "07/09/2025"
+        }
+      ],
+      "admit_dt": "01/15/2025",
+      "discharge_dt": "04/25/2025",
+      "allergies": "Codeine; Iodine contrast",
+      "vitals": "BP 135/94, HR 77, T 99.6F, RR 26, SpO2 88%",
+      "addr": "5668 Maple Dr, Madison"
+    },
+    {
+      "mrn": "CG-010035",
+      "patient_name": "Harris, Donna",
+      "dob": "12/09/2001",
+      "sex": "F",
+      "diagnosis": "CVA; COPD",
+      "medications": "Lisinopril 10mg QD",
+      "attending_physician": "Dr. L. Johansson",
+      "dept": "Psychiatry",
+      "doctor_notes": "Post-op day 5. Wound healing well. No signs of infection. Cont. ABx.",
+      "labs": [
+        {
+          "test": "Ferritin",
+          "result": "248 ng/mL",
+          "dt": "05/25/2025"
+        },
+        {
+          "test": "HbA1c",
+          "result": "11.5%",
+          "dt": "04/22/2024"
+        },
+        {
+          "test": "BNP",
+          "result": "690 pg/mL",
+          "dt": "07/25/2025"
+        }
+      ],
+      "admit_dt": "08/27/2025",
+      "discharge_dt": null,
+      "allergies": "Codeine; NKDA",
+      "phone": "(946) 521-7909",
+      "addr": "1163 Main St, Chester"
+    },
+    {
+      "mrn": "CG-010036",
+      "patient_name": "Harris, Mary",
+      "dob": "11/02/1955",
+      "sex": "F",
+      "diagnosis": "TIA; GERD",
+      "medications": "Gabapentin 300mg TID; Warfarin 5mg QD; Omeprazole 20mg QD; Rivaroxaban 20mg QD",
+      "attending_physician": "Dr. J. Ramirez",
+      "dept": "Oncology",
+      "doctor_notes": "Pt reports worsening dysuria x 12d. Exam shows Crackles at bases. Adjusting Duloxetine.",
+      "labs": [
+        {
+          "test": "Ferritin",
+          "result": "356 ng/mL",
+          "dt": "05/12/2025"
+        },
+        {
+          "test": "TSH",
+          "result": "7.95 mIU/L",
+          "dt": "04/29/2024"
+        },
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "03/27/2024"
+        },
+        {
+          "test": "PT/INR",
+          "result": "PT 17.3s, INR 1.8",
+          "dt": "09/09/2025"
+        }
+      ],
+      "admit_dt": "06/01/2025",
+      "discharge_dt": "11/25/2025",
+      "allergies": "Morphine; PCN; Amoxicillin",
+      "vitals": "BP 129/67, HR 94, T 102.6F, RR 15, SpO2 94%",
+      "phone": "(591) 781-6608",
+      "addr": "2897 Elm Blvd, Arlington"
+    },
+    {
+      "mrn": "CG-010037",
+      "patient_name": "Moore, Joshua",
+      "dob": "04/17/1992",
+      "sex": "M",
+      "diagnosis": "RA; IPF",
+      "medications": "Albuterol 2puffs PRN; Azithromycin 250mg QD x5d; Atorvastatin 40mg QHS",
+      "attending_physician": "Dr. M. O'Brien",
+      "dept": "Nephrology",
+      "doctor_notes": "Pt admitted w/ acute hemoptysis. Guarding present. Consult Rheumatology for eval.",
+      "labs": [
+        {
+          "test": "BNP",
+          "result": "1446 pg/mL",
+          "dt": "11/18/2024"
+        },
+        {
+          "test": "PT/INR",
+          "result": "PT 15.1s, INR 1.7",
+          "dt": "03/14/2025"
+        }
+      ],
+      "admit_dt": "07/24/2025",
+      "discharge_dt": null,
+      "allergies": "Codeine; ACE inhibitors; Morphine",
+      "phone": "(290) 897-8952"
+    },
+    {
+      "mrn": "CG-010038",
+      "patient_name": "Davis, Carol",
+      "dob": "09/07/1939",
+      "sex": "F",
+      "diagnosis": "HLD; HCC",
+      "medications": "Atorvastatin 40mg QHS; Azithromycin 250mg QD x5d; Gabapentin 300mg TID; Albuterol 2puffs PRN; Pantoprazole 40mg QD",
+      "attending_physician": "Dr. R. Patel",
+      "dept": "Endocrinology",
+      "doctor_notes": "Pt presents with c/o polyuria. Vitals stable. Bilateral LE edema 2+. Plan: Admit for observation.",
+      "labs": [
+        {
+          "test": "Troponin",
+          "result": "4.03 ng/mL",
+          "dt": "12/22/2024"
+        },
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "07/18/2025"
+        },
+        {
+          "test": "Lipid Panel",
+          "result": "TC 223, LDL 169, HDL 49, TG 377",
+          "dt": "11/23/2024"
+        }
+      ],
+      "admit_dt": "03/24/2024",
+      "discharge_dt": "10/03/2025",
+      "vitals": "BP 103/60, HR 71, T 101.3F, RR 23, SpO2 91%",
+      "phone": "(934) 645-9194",
+      "addr": "305 Oak Ave, Madison"
+    },
+    {
+      "mrn": "CG-010039",
+      "patient_name": "Davis, William",
+      "dob": "10/17/1966",
+      "sex": "M",
+      "diagnosis": "C.diff; IPF",
+      "medications": "Furosemide 40mg QD; Eliquis 5mg BID; HCTZ 25mg QD",
+      "attending_physician": "Dr. T. Williams",
+      "dept": "ICU",
+      "doctor_notes": "Pt admitted w/ acute syncope. Skin warm and dry. Consult ICU for eval.",
+      "labs": [
+        {
+          "test": "CBC",
+          "result": "WBC 7.2, RBC 4.5, Hgb 13.2, Plt 250",
+          "dt": "11/22/2024"
+        },
+        {
+          "test": "ESR",
+          "result": "17 mm/hr",
+          "dt": "02/08/2024"
+        },
+        {
+          "test": "BNP",
+          "result": "1809 pg/mL",
+          "dt": "04/22/2025"
+        },
+        {
+          "test": "PSA",
+          "result": "7.5 ng/mL",
+          "dt": "09/30/2024"
+        }
+      ],
+      "admit_dt": "11/14/2025",
+      "discharge_dt": "02/04/2025",
+      "vitals": "BP 142/97, HR 91, T 100.3F, RR 15, SpO2 93%",
+      "phone": "(533) 547-7233",
+      "addr": "9671 Maple Dr, Burlington"
+    },
+    {
+      "mrn": "CG-010040",
+      "patient_name": "Jones, Anthony",
+      "dob": "10/11/1962",
+      "sex": "M",
+      "diagnosis": "Pancreatitis; OA",
+      "medications": "Lisinopril 10mg QD; Metformin 500mg BID; Levothyroxine 50mcg QD; Metoprolol 25mg BID",
+      "attending_physician": "Dr. M. O'Brien",
+      "dept": "Gastroenterology",
+      "doctor_notes": "Discharge summary: Admitted for Pancreatitis. Treated w/ HCTZ. Stable for d/c.",
+      "labs": [
+        {
+          "test": "CRP",
+          "result": "5.8 mg/L",
+          "dt": "07/23/2024"
+        }
+      ],
+      "admit_dt": "06/25/2024",
+      "discharge_dt": "10/10/2025",
+      "allergies": "Amoxicillin",
+      "phone": "(450) 894-5646",
+      "addr": "1273 Elm Blvd, Madison"
+    },
+    {
+      "mrn": "CG-010041",
+      "patient_name": "White, Nancy",
+      "dob": "12/23/1952",
+      "sex": "F",
+      "diagnosis": "CRC; GAD",
+      "medications": "Warfarin 5mg QD; HCTZ 25mg QD; Rivaroxaban 20mg QD; Pantoprazole 40mg QD",
+      "attending_physician": "Dr. R. Patel",
+      "dept": "Oncology",
+      "doctor_notes": "Pt reports worsening back pain x 7d. Exam shows Lungs CTA bilaterally. Adjusting Gabapentin.",
+      "labs": [
+        {
+          "test": "TSH",
+          "result": "6.93 mIU/L",
+          "dt": "02/02/2025"
+        },
+        {
+          "test": "HbA1c",
+          "result": "10.6%",
+          "dt": "01/09/2025"
+        },
+        {
+          "test": "Ferritin",
+          "result": "189 ng/mL",
+          "dt": "10/07/2025"
+        },
+        {
+          "test": "ESR",
+          "result": "54 mm/hr",
+          "dt": "08/13/2025"
+        }
+      ],
+      "admit_dt": "01/11/2024",
+      "discharge_dt": "11/04/2025",
+      "allergies": "Iodine contrast",
+      "vitals": "BP 136/72, HR 117, T 100.9F, RR 24, SpO2 95%",
+      "phone": "(829) 796-8710",
+      "addr": "9573 Pine Ln, Madison"
+    },
+    {
+      "mrn": "CG-010042",
+      "patient_name": "Hernandez, Elizabeth",
+      "dob": "03/28/1953",
+      "sex": "F",
+      "diagnosis": "HCC; Pancreatitis",
+      "medications": "Azithromycin 250mg QD x5d",
+      "attending_physician": "Dr. K. Nakamura",
+      "dept": "Oncology",
+      "doctor_notes": "F/U visit for HCC. JVD noted. Continue current meds. RTC 4w.",
+      "labs": [
+        {
+          "test": "Vitamin D",
+          "result": "32 ng/mL",
+          "dt": "12/15/2025"
+        },
+        {
+          "test": "PT/INR",
+          "result": "PT 11.9s, INR 1.5",
+          "dt": "08/23/2024"
+        }
+      ],
+      "admit_dt": "08/10/2025",
+      "discharge_dt": "08/01/2025",
+      "allergies": "Shellfish; Morphine; ASA",
+      "vitals": "BP 137/67, HR 79, T 97.3F, RR 13, SpO2 98%",
+      "addr": "3897 Main St, Riverside"
+    },
+    {
+      "mrn": "CG-010043",
+      "patient_name": "Hernandez, Joseph",
+      "dob": "01/10/1976",
+      "sex": "M",
+      "diagnosis": "MS; PTSD",
+      "medications": "Aspirin 81mg QD; Levothyroxine 50mcg QD",
+      "attending_physician": "Dr. R. Patel",
+      "dept": "ICU",
+      "doctor_notes": "Post-op day 14. Wound healing well. No signs of infection. Cont. ABx.",
+      "labs": [
+        {
+          "test": "Ferritin",
+          "result": "310 ng/mL",
+          "dt": "05/06/2025"
+        }
+      ],
+      "admit_dt": "01/03/2024",
+      "discharge_dt": "04/09/2025",
+      "allergies": "Amoxicillin; NKDA",
+      "vitals": "BP 175/60, HR 68, T 100.3F, RR 21, SpO2 98%",
+      "phone": "(724) 265-1953",
+      "addr": "5844 Oak Ave, Springfield"
+    },
+    {
+      "mrn": "CG-010044",
+      "patient_name": "White, David",
+      "dob": "08/11/1971",
+      "sex": "M",
+      "diagnosis": "COPD; Sz disorder",
+      "medications": "Losartan 50mg QD; Azithromycin 250mg QD x5d; Pantoprazole 40mg QD",
+      "attending_physician": "Dr. T. Williams",
+      "dept": "Rheumatology",
+      "doctor_notes": "Pt presents with c/o orthopnea. Vitals stable. Bilateral LE edema 2+. Plan: Start new med; recheck in 2w.",
+      "labs": [
+        {
+          "test": "BNP",
+          "result": "310 pg/mL",
+          "dt": "03/18/2024"
+        }
+      ],
+      "admit_dt": "03/17/2024",
+      "discharge_dt": null,
+      "phone": "(438) 867-7255",
+      "addr": "6054 Maple Dr, Fairview"
+    },
+    {
+      "mrn": "CG-010045",
+      "patient_name": "Garcia, Michael",
+      "dob": "01/03/1964",
+      "sex": "M",
+      "diagnosis": "BPH; ALS",
+      "medications": "Tamsulosin 0.4mg QD; Azithromycin 250mg QD x5d; Aspirin 81mg QD",
+      "attending_physician": "Dr. S. Kim",
+      "dept": "Nephrology",
+      "doctor_notes": "Pt presents with c/o diarrhea. Vitals stable. JVD noted. Plan: Refer to specialist.",
+      "labs": [
+        {
+          "test": "PT/INR",
+          "result": "PT 13.4s, INR 2.7",
+          "dt": "12/18/2025"
+        }
+      ],
+      "admit_dt": "04/13/2025",
+      "discharge_dt": null,
+      "vitals": "BP 123/61, HR 113, T 98.7F, RR 25, SpO2 95%",
+      "addr": "504 Elm Blvd, Chester"
+    },
+    {
+      "mrn": "CG-010046",
+      "patient_name": "Hernandez, Betty",
+      "dob": "01/18/1948",
+      "sex": "F",
+      "diagnosis": "SLE; CLL",
+      "medications": "Amlodipine 5mg QD; Eliquis 5mg BID; Albuterol 2puffs PRN; Pantoprazole 40mg QD; Duloxetine 60mg QD",
+      "attending_physician": "Dr. C. DeSilva",
+      "dept": "Rheumatology",
+      "doctor_notes": "F/U visit for SLE. Skin warm and dry. Continue current meds. RTC 3w.",
+      "labs": [
+        {
+          "test": "BNP",
+          "result": "744 pg/mL",
+          "dt": "12/19/2024"
+        }
+      ],
+      "admit_dt": "07/28/2025",
+      "discharge_dt": "10/01/2025",
+      "allergies": "Amoxicillin; Shellfish; Erythromycin",
+      "phone": "(442) 309-6704",
+      "addr": "1223 Elm Blvd, Riverside"
+    },
+    {
+      "mrn": "CG-010047",
+      "patient_name": "Harris, Daniel",
+      "dob": "06/11/1944",
+      "sex": "M",
+      "diagnosis": "CVA; UTI",
+      "medications": "Metformin 500mg BID",
+      "attending_physician": "Dr. T. Williams",
+      "dept": "Cardiology",
+      "doctor_notes": "Pt reports worsening syncope x 4d. Exam shows JVD noted. Adjusting Insulin.",
+      "labs": [
+        {
+          "test": "Troponin",
+          "result": "2.64 ng/mL",
+          "dt": "06/22/2024"
+        },
+        {
+          "test": "CBC",
+          "result": "WBC 7.2, RBC 4.5, Hgb 13.2, Plt 250",
+          "dt": "10/04/2025"
+        },
+        {
+          "test": "Ferritin",
+          "result": "381 ng/mL",
+          "dt": "03/23/2025"
+        }
+      ],
+      "admit_dt": "11/09/2024",
+      "discharge_dt": null,
+      "allergies": "ACE inhibitors",
+      "vitals": "BP 134/70, HR 61, T 99.0F, RR 14, SpO2 93%",
+      "phone": "(522) 512-1990",
+      "addr": "6624 Maple Dr, Arlington"
+    },
+    {
+      "mrn": "CG-010048",
+      "patient_name": "Jackson, Mary",
+      "dob": "07/28/1947",
+      "sex": "F",
+      "diagnosis": "CLL",
+      "medications": "Losartan 50mg QD; Azithromycin 250mg QD x5d; Atorvastatin 40mg QHS; Omeprazole 20mg QD; Amlodipine 5mg QD",
+      "attending_physician": "Dr. M. O'Brien",
+      "dept": "Emergency Medicine",
+      "doctor_notes": "Routine check. CLL well-controlled. Tenderness at RUQ. No changes to regimen.",
+      "labs": [
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "09/30/2025"
+        },
+        {
+          "test": "TSH",
+          "result": "6.50 mIU/L",
+          "dt": "05/04/2025"
+        }
+      ],
+      "admit_dt": "10/21/2024",
+      "discharge_dt": "09/23/2025",
+      "allergies": "Peanuts; Morphine; PCN",
+      "vitals": "BP 178/77, HR 72, T 100.4F, RR 25, SpO2 90%",
+      "phone": "(421) 801-8477",
+      "addr": "3823 Pine Ln, Franklin"
+    },
+    {
+      "mrn": "CG-010049",
+      "patient_name": "White, Anthony",
+      "dob": "08/22/1980",
+      "sex": "M",
+      "diagnosis": "PD",
+      "medications": "Sertraline 50mg QD; Metoprolol 25mg BID",
+      "attending_physician": "Dr. R. Patel",
+      "dept": "Rheumatology",
+      "doctor_notes": "Discharge summary: Admitted for PD. Treated w/ Metformin. Stable for d/c.",
+      "labs": [
+        {
+          "test": "ESR",
+          "result": "10 mm/hr",
+          "dt": "08/14/2024"
+        }
+      ],
+      "admit_dt": "04/08/2024",
+      "discharge_dt": null,
+      "allergies": "Iodine contrast; Latex; Codeine",
+      "vitals": "BP 139/73, HR 71, T 98.8F, RR 15, SpO2 93%",
+      "phone": "(282) 664-8707"
+    },
+    {
+      "mrn": "CG-010050",
+      "patient_name": "Brown, Mary",
+      "dob": "09/12/1960",
+      "sex": "F",
+      "diagnosis": "Cirrhosis; TIA",
+      "medications": "Prednisone 10mg QD; Warfarin 5mg QD; Tamsulosin 0.4mg QD",
+      "attending_physician": "Dr. S. Kim",
+      "dept": "Psychiatry",
+      "doctor_notes": "Routine check. Cirrhosis well-controlled. Bilateral LE edema 2+. No changes to regimen.",
+      "labs": [
+        {
+          "test": "CBC",
+          "result": "WBC 7.2, RBC 4.5, Hgb 13.2, Plt 250",
+          "dt": "11/20/2024"
+        },
+        {
+          "test": "BMP",
+          "result": "Na 140, K 4.1, Cl 102, CO2 24, BUN 18, Cr 1.0, Glu 110",
+          "dt": "02/08/2025"
+        },
+        {
+          "test": "Lipid Panel",
+          "result": "TC 160, LDL 145, HDL 64, TG 261",
+          "dt": "07/01/2025"
+        },
+        {
+          "test": "PT/INR",
+          "result": "PT 11.4s, INR 3.7",
+          "dt": "05/02/2024"
+        }
+      ],
+      "admit_dt": "09/04/2025",
+      "discharge_dt": null,
+      "allergies": "Codeine; NKDA; Erythromycin",
+      "vitals": "BP 167/85, HR 59, T 98.9F, RR 19, SpO2 91%",
+      "phone": "(973) 410-9897",
+      "addr": "9219 Pine Ln, Madison"
+    },
+    {
+      "mrn": "CG-010051",
+      "patient_name": "Rodriguez, Daniel",
+      "dob": "02/09/1979",
+      "sex": "M",
+      "diagnosis": "PE; CHF",
+      "medications": "Metoprolol 25mg BID; Insulin Glargine 20u QHS",
+      "attending_physician": "Dr. A. Nguyen",
+      "dept": "Pulmonology",
+      "doctor_notes": "Routine check. PE well-controlled. Crackles at bases. No changes to regimen.",
+      "labs": [
+        {
+          "test": "HbA1c",
+          "result": "9.0%",
+          "dt": "01/22/2025"
+        },
+        {
+          "test": "PT/INR",
+          "result": "PT 14.8s, INR 3.0",
+          "dt": "08/07/2024"
+        },
+        {
+          "test": "Ferritin",
+          "result": "411 ng/mL",
+          "dt": "06/29/2025"
+        },
+        {
+          "test": "Vitamin D",
+          "result": "59 ng/mL",
+          "dt": "01/03/2025"
+        }
+      ],
+      "admit_dt": "11/14/2025",
+      "discharge_dt": "01/24/2025",
+      "allergies": "Morphine",
+      "phone": "(355) 989-8741",
+      "addr": "3796 Pine Ln, Clinton"
+    },
+    {
+      "mrn": "CG-010052",
+      "patient_name": "Wilson, George",
+      "dob": "08/05/1991",
+      "sex": "M",
+      "diagnosis": "PTSD; PD",
+      "medications": "Lisinopril 10mg QD",
+      "attending_physician": "Dr. A. Nguyen",
+      "dept": "Cardiology",
+      "doctor_notes": "Pt reports worsening back pain x 6d. Exam shows Neuro exam grossly intact. Adjusting Omeprazole.",
+      "labs": [
+        {
+          "test": "PT/INR",
+          "result": "PT 12.3s, INR 2.9",
+          "dt": "02/08/2024"
+        },
+        {
+          "test": "Ferritin",
+          "result": "470 ng/mL",
+          "dt": "04/24/2024"
+        },
+        {
+          "test": "TSH",
+          "result": "6.73 mIU/L",
+          "dt": "12/14/2024"
+        }
+      ],
+      "admit_dt": "05/11/2025",
+      "discharge_dt": "06/03/2025",
+      "allergies": "Shellfish; NKDA; Amoxicillin",
+      "vitals": "BP 117/89, HR 72, T 101.1F, RR 27, SpO2 88%",
+      "phone": "(568) 385-2546",
+      "addr": "7546 Main St, Franklin"
+    },
+    {
+      "mrn": "CG-010053",
+      "patient_name": "Jackson, Donna",
+      "dob": "06/16/1963",
+      "sex": "F",
+      "diagnosis": "DM2; Schizophrenia",
+      "medications": "Levothyroxine 50mcg QD; Gabapentin 300mg TID; Pantoprazole 40mg QD",
+      "attending_physician": "Dr. C. DeSilva",
+      "dept": "Emergency Medicine",
+      "doctor_notes": "Pt admitted w/ acute blurred vision. Skin warm and dry. Consult Endocrinology for eval.",
+      "labs": [
+        {
+          "test": "Urinalysis",
+          "result": "pH 6.0, SG 1.020, Protein neg, Glucose neg",
+          "dt": "02/11/2025"
+        },
+        {
+          "test": "CBC",
+          "result": "WBC 7.2, RBC 4.5, Hgb 13.2, Plt 250",
+          "dt": "08/08/2025"
+        },
+        {
+          "test": "Vitamin D",
+          "result": "58 ng/mL",
+          "dt": "08/01/2024"
+        }
+      ],
+      "admit_dt": "05/17/2025",
+      "discharge_dt": "04/19/2025",
+      "allergies": "Peanuts; Latex",
+      "phone": "(275) 920-4343"
+    },
+    {
+      "mrn": "CG-010054",
+      "patient_name": "Moore, Christopher",
+      "dob": "03/28/1955",
+      "sex": "M",
+      "diagnosis": "RA",
+      "medications": "Tamsulosin 0.4mg QD; Levothyroxine 50mcg QD; Pantoprazole 40mg QD",
+      "attending_physician": "Dr. R. Patel",
+      "dept": "Oncology",
+      "doctor_notes": "Pt admitted w/ acute wt loss. Skin warm and dry. Consult Pulmonology for eval.",
+      "labs": [
+        {
+          "test": "CRP",
+          "result": "11.2 mg/L",
+          "dt": "01/12/2024"
+        },
+        {
+          "test": "PSA",
+          "result": "13.8 ng/mL",
+          "dt": "03/09/2025"
+        }
+      ],
+      "admit_dt": "03/03/2024",
+      "discharge_dt": null,
+      "allergies": "Morphine",
+      "vitals": "BP 133/96, HR 75, T 99.4F, RR 22, SpO2 98%",
+      "addr": "6738 Elm Blvd, Madison"
+    },
+    {
+      "mrn": "CG-010055",
+      "patient_name": "Lopez, Matthew",
+      "dob": "03/14/1970",
+      "sex": "M",
+      "diagnosis": "Pancreatitis; CKD Stage III",
+      "medications": "Clopidogrel 75mg QD",
+      "attending_physician": "Dr. K. Nakamura",
+      "dept": "Endocrinology",
+      "doctor_notes": "Pt reports worsening palpitations x 1d. Exam shows Wheezing noted on auscultation. Adjusting Pantoprazole.",
+      "labs": [
+        {
+          "test": "PSA",
+          "result": "2.0 ng/mL",
+          "dt": "04/15/2025"
+        },
+        {
+          "test": "PT/INR",
+          "result": "PT 16.8s, INR 3.0",
+          "dt": "08/12/2025"
+        },
+        {
+          "test": "ESR",
+          "result": "2 mm/hr",
+          "dt": "09/12/2025"
+        }
+      ],
+      "admit_dt": "04/02/2024",
+      "discharge_dt": "05/11/2025",
+      "allergies": "Amoxicillin; Codeine; Erythromycin",
+      "vitals": "BP 129/83, HR 104, T 102.1F, RR 22, SpO2 91%",
+      "phone": "(876) 760-3881",
+      "addr": "9189 Pine Ln, Fairview"
+    }
+  ]
+}

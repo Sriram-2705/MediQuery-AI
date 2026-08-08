@@ -1,0 +1,36 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Hugging Face cache
+hf_cache/
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/dist/
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+ingestion/logs/
+
+# Runtime-generated data
+data/audit_log.json
+
+# ChromaDB vector database
+vector_embedding/chroma_db/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
